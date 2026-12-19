@@ -5,7 +5,7 @@
     "name": "Sukienka w kwiaty Newbie Woman",
     "price": "549.99",
     "selector": "",
-    "last_updated": "2026-12-18T23:14:28.519842"
+    "last_updated": "2026-12-19T13:43:38.332613"
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "name": "Gogle VR OCULUS Meta Quest 3S 256GB",
     "price": "1799",
     "selector": "#section_offer-available > div.price-box > div.prices-section > div > div > span.whole",
-    "last_updated": "2026-12-18T23:14:28.781332"
+    "last_updated": "2026-12-19T13:43:38.583498"
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "name": "CZÃÅENKA Z PASKIEM NA NISKIM OBCASIE - SKÃRA NATURALNA - MODEL 393 LATTE",
     "price": 399.0,
     "selector": "#zakup-zwykly > div > span:nth-child(3)",
-    "last_updated": "2026-12-18T23:14:30.094743"
+    "last_updated": "2026-12-19T13:43:39.909087"
   },
   {
     "id": 4,
@@ -29,6 +29,6 @@
     "name": " Colostrobaza 5%, krem przeciwzmarszczkowy, 30 g",
     "price": 18.71,
     "selector": "",
-    "last_updated": "2026-12-18T23:14:31.663440"
+    "last_updated": "2026-12-19T13:43:41.350510"
   }
 ]
